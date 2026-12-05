@@ -1303,6 +1303,9 @@ main {
   box-shadow: 0 3px 0 rgba(225, 119, 49, .22);
   transform: translateY(-2px);
 }
+.profile-portrait .profile-thumb {
+  width: min(64px, calc((100% - 40px) / 5));
+}
 .profile-thumb img {
   width: 100%;
   height: 100%;
@@ -1852,6 +1855,7 @@ main {
     scrollbar-width: thin;
   }
   .profile-thumb { width: 58px; border-radius: 10px; }
+  .profile-portrait .profile-thumb { width: 58px; }
   .profile-card,
   .guide-card,
   .guide-fa,
