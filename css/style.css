@@ -1268,6 +1268,8 @@ main {
 }
 .profile-model-stage {
   height: min(680px, 72vh);
+  position: relative;
+  container-type: size;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -1277,6 +1279,16 @@ main {
   height: 100%;
   margin: 0 auto;
   object-fit: contain;
+}
+.profile-model-stage img[src="assets/gallery/fa-122-isuka-glasses.png"] {
+  /* Fit the illustration inside the frame using its visible bounds, excluding transparent margins. */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(164cqw, 69cqh);
+  max-width: none;
+  height: auto;
+  translate: -47.1% -47.7%;
 }
 .profile-thumbs {
   display: flex;
