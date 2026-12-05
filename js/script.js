@@ -244,9 +244,9 @@
     { name: "ねこきのさん", src: "assets/gallery/fa-118-nekokino.jpg", twitter: "" },
     { name: "野しゃるさん", src: "assets/gallery/fa-119-nosharu.jpg", twitter: "https://x.com/_lool_hello/status/2115162376446386456/photo/1", watermark: "white" },
     { name: "ななせさく。さん", src: "assets/gallery/fa-120-nanase-saku.png", twitter: "https://x.com/nanase_saku39", commission: true },
-    { name: "邉 しゅんか様", src: "assets/gallery/fa-121-shunka.png", twitter: "https://x.com/llhotorill", commission: true },
-    { name: "イスカ様", src: "assets/gallery/fa-122-isuka-glasses.png", twitter: "https://x.com/isuka_83", commission: true },
-    { name: "イスカ様", src: "assets/gallery/fa-123-isuka.png", twitter: "https://x.com/isuka_83", commission: true },
+    { name: "邉 しゅんかさん", src: "assets/gallery/fa-121-shunka.png", twitter: "https://x.com/llhotorill", commission: true },
+    { name: "イスカさん", src: "assets/gallery/fa-122-isuka-glasses.png", twitter: "https://x.com/isuka_83", commission: true },
+    { name: "イスカさん", src: "assets/gallery/fa-123-isuka.png", twitter: "https://x.com/isuka_83", commission: true },
   ];
   const WATERMARK_WHITE = "assets/images/watermark-no-repost-white.png";
   const WATERMARK_BLACK = "assets/images/watermark-no-repost-black.png";
